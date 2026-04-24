@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="img/logoneaoaseo.png">
+    <title>Neoaseo en construcción</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <script src="js/jquery.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        let value = 1;
+
+        function updateDisplay() {
+            if (value >= 1) {
+                document.getElementById('counterValue').textContent = value;
+            } else {
+                value = 1
+                document.getElementById('counterValue').textContent = value;
+            }
+
+        }
+
+        function decrease() {
+            value--;
+            updateDisplay();
+        }
+
+        function increase() {
+            value++;
+            updateDisplay();
+        }
+    </script>
+</head>
+
+<body>
+
+    <!--Modal página de carga-->
+    <div class="m-carga">
+        <div class="escena">
+            <div class="burbuja">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" preserveAspectRatio="xMidYMax slice"
+                    style="height: inherit;width: 100%;">
+                    <g fill="#008dff" fill-opacity=".1" transform="translate(5 23)">
+                        <g id="burbuja-bottom-layer">
+                            <ellipse cx="6" cy="1009.5" rx="6" ry="5.5" />
+                            <ellipse cx="138" cy="1110.5" rx="6" ry="5.5" />
+                            <ellipse cx="398" cy="1055.5" rx="6" ry="5.5" />
+                            <ellipse cx="719" cy="1284.5" rx="6" ry="5.5" />
+                            <ellipse cx="760" cy="1155.5" rx="6" ry="5.5" />
+                            <ellipse cx="635" cy="1459.5" rx="10" ry="5.5" />
+                            <ellipse cx="478" cy="1335.5" rx="6" ry="5.5" />
+                            <ellipse cx="322" cy="1414.5" rx="6" ry="5.5" />
+                            <ellipse cx="247" cy="1234.5" rx="6" ry="5.5" />
+                            <ellipse cx="154" cy="1425.5" rx="6" ry="5.5" />
+                            <ellipse cx="731" cy="773.5" rx="6" ry="5.5" />
+                            <ellipse cx="599" cy="874.5" rx="6" ry="5.5" />
+                            <ellipse cx="339" cy="819.5" rx="6" ry="5.5" />
+                            <ellipse cx="239" cy="1004.5" rx="6" ry="5.5" />
+                            <ellipse cx="113" cy="863.5" rx="6" ry="5.5" />
+                            <ellipse cx="102" cy="1223.5" rx="6" ry="5.5" />
+                            <ellipse cx="395" cy="1155.5" rx="6" ry="5.5" />
+                            <ellipse cx="826" cy="943.5" rx="6" ry="5.5" />
+                            <ellipse cx="626" cy="1054.5" rx="6" ry="5.5" />
+                            <ellipse cx="887" cy="1366.5" rx="6" ry="5.5" />
+                            <ellipse cx="6" cy="241.5" rx="6" ry="5.5" />
+                            <ellipse cx="138" cy="342.5" rx="6" ry="5.5" />
+                            <ellipse cx="398" cy="287.5" rx="6" ry="5.5" />
+                            <ellipse cx="719" cy="516.5" rx="6" ry="5.5" />
+                            <ellipse cx="760" cy="387.5" rx="6" ry="5.5" />
+                            <ellipse cx="635" cy="691.5" rx="6" ry="5.5" />
+                            <ellipse cx="478" cy="567.5" rx="6" ry="5.5" />
+                            <ellipse cx="322" cy="646.5" rx="6" ry="5.5" />
+                            <ellipse cx="247" cy="466.5" rx="6" ry="5.5" />
+                            <ellipse cx="154" cy="657.5" rx="6" ry="5.5" />
+                            <ellipse cx="731" cy="5.5" rx="6" ry="5.5" />
+                            <ellipse cx="599" cy="106.5" rx="6" ry="5.5" />
+                            <ellipse cx="339" cy="51.5" rx="6" ry="5.5" />
+                            <ellipse cx="239" cy="236.5" rx="6" ry="5.5" />
+                            <ellipse cx="113" cy="95.5" rx="6" ry="5.5" />
+                            <ellipse cx="102" cy="455.5" rx="6" ry="5.5" />
+                            <ellipse cx="395" cy="387.5" rx="6" ry="5.5" />
+                            <ellipse cx="826" cy="175.5" rx="6" ry="5.5" />
+                            <ellipse cx="626" cy="286.5" rx="6" ry="5.5" />
+                            <ellipse cx="887" cy="598.5" rx="6" ry="5.5" />
+                        </g>
+                    </g>
+                    <g fill="#0098ff" fill-opacity=".3" transform="translate(65 63)">
+                        <g id="burbuja-top-layer">
+                            <circle cx="8" cy="776" r="8" />
+                            <circle cx="189" cy="925" r="8" />
+                            <circle cx="548" cy="844" r="8" />
+                            <circle cx="685" cy="1115" r="8" />
+                            <circle cx="858" cy="909" r="8" />
+                            <circle cx="874" cy="1438" r="8" transform="rotate(180 874 1438)" />
+                            <circle cx="657" cy="1256" r="8" transform="rotate(180 657 1256)" />
+                            <circle cx="443" cy="1372" r="8" transform="rotate(180 443 1372)" />
+                            <circle cx="339" cy="1107" r="8" transform="rotate(180 339 1107)" />
+                            <circle cx="24" cy="1305" r="8" transform="rotate(180 24 1305)" />
+                            <circle cx="8" cy="8" r="8" />
+                            <circle cx="189" cy="157" r="8" />
+                            <circle cx="548" cy="76" r="8" />
+                            <circle cx="685" cy="347" r="8" />
+                            <circle cx="858" cy="141" r="8" />
+                            <circle cx="874" cy="670" r="8" transform="rotate(180 874 670)" />
+                            <circle cx="657" cy="488" r="8" transform="rotate(180 657 488)" />
+                            <circle cx="443" cy="604" r="8" transform="rotate(180 443 604)" />
+                            <circle cx="339" cy="339" r="8" transform="rotate(180 339 339)" />
+                            <circle cx="24" cy="537" r="8" transform="rotate(180 24 537)" />
+                        </g>
+                    </g>
+                </svg>
+                <div class="center white">
+                    <img src="img/logoneaoaseo.png" alt="logo neo aseos">
+                    <p>Cargando</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--Filtros negros-->
+    <div class="filtro-g"></div>
+    <div class="filtro-modal-producto"></div>
+    <div class="filtro-coti"></div>
+
+    <!--PAginas Modal-->
+    <div class="modal-producto">
+        <span class="btn-cerrar">X</span>
+        <span class="id-producto">653553</span>
+        <img src="img/productos/producto2.png" alt="imagen producto">
+        <div class="info-m-producto">
+            <h2>Nombre Producto</h2>
+            <h3>Categoria producto</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint nesciunt dolore quidem libero sed
+                voluptates, dolorem magnam eum nulla soluta harum natus repudiandae facere incidunt. Soluta
+                numquam quis repellat esse!</p>
+            <div class="p-precio">
+                <h4 class="p-normal">Precio Normal: <span> $566.666</span></h4>
+                <h4 class="p-oferta">Precio Descuento: <span>$445.444</span> </h4>
+            </div>
+            <div class="box-cantidad">
+                <h4>Cantidad:</h4>
+                <input type="number" value="1" min="1">
+            </div>
+            <div class="total-modal">
+                <h2>Total: <span>$477.777</span></h2>
+            </div>
+            <button class="btn-cotizar">Cotizar</button>
+        </div>
+
+    </div>
+
+
+
+    <!--Nav-->
+    <header>
+        <nav>
+            <div class="box-redes">
+                <div>
+                    <p>Envíos gratis por compras sobre $100.000</p>
+                </div>
+                <div>
+                    <img src="img/mail negro.png" alt="email neo aseo">
+                    <img src="img/tel-negro.png" alt="telefono neo aseo">
+                    <img src="img/whatsapp-negro.png" alt="whatsapp neo aseo">
+                    <img src="img/instagram.png" alt="instagram neo aseo">
+                </div>
+            </div>
+
+
+            <!--MENU RESPONSIVE-->
+            <!---->
+            <div class="box-menu-respo">
+                <div class="menu-respo">
+                    <div class="btn-menu">
+                        <div class="hamburger">
+                            <div class="_layer -top"></div>
+                            <div class="_layer -mid"></div>
+                            <div class="_layer -bottom"></div>
+                        </div>
+                    </div>
+                    <div class="logo-respo">
+                        <img src="img/logoneaoaseo.png" alt="logo neo Aseos">
+                    </div>
+                    <div class="carro-respo">
+                        <a href="#compra"> <img src="img/shopping.png" alt="imagen carro compra"></a><span>0</span>
+                    </div>
+                </div>
+
+                <div class="modal-menu">
+                    <ul>
+                        <li><a href="#">Ofertas</a></li>
+                        <li><a href="#">Catálogo</a></li>
+                        <li><a href="#">Contacto</a></li>
+                        <li><a href="#">Mi Compra</a></li>
+                    </ul>
+                    <div>
+                        <a href="#"><img src="img/mail negro.png" alt="email neo aseo"></a>
+                        <a href="#"><img src="img/tel-negro.png" alt="telefono neo aseo"></a>
+                        <a href="#"><img src="img/whatsapp-negro.png" alt="whatsapp neo aseo"></a>
+                        <a href="#"><img src="img/instagram.png" alt="instagram neo aseo"></a>
+                    </div>
+                </div>
+
+
+
+
+            </div>
+
+            <!--Lista de carro de compras-->
+            <div class="lista-carro">
+                <h2>Mis Productos</h2>
+                <ul>
+                    <li>
+                        <img src="img/productos/producto2.png" alt="producto 2">
+                        <div class="info-carro">
+                            <h2 class="nom-carro">Nombre 1</h2>
+                            <h3 class="cat-carro">Categoría Producto</h3>
+                        </div>
+                        <div class="counter">
+                            <button class="btn" onclick="decrease()">−</button>
+                            <div class="value" id="counterValue">1</div>
+                            <button class="btn" onclick="increase()">+</button>
+                        </div>
+                        <div class="precio-list">
+
+                            <h4 class="p-normal-list">Unidad: <span>$566.666</span> </h4>
+                            <h4 class="p-total-list">Total: <span>$445.444</span> </h4>
+                        </div>
+
+                        <button class="btn-eliminar-list">X</button>
+                    </li>
+                    <li>
+                        <img src="img/productos/producto3.png" alt="producto 2">
+                        <div class="info-carro">
+                            <h2 class="nom-carro">Nombre 1</h2>
+                            <h3 class="cat-carro">Categoría Producto</h3>
+                        </div>
+                        <div class="counter">
+                            <button class="btn" onclick="decrease()">−</button>
+                            <div class="value" id="counterValue">1</div>
+                            <button class="btn" onclick="increase()">+</button>
+                        </div>
+                        <div class="precio-list">
+
+                            <h4 class="p-normal-list">Unidad: <span>$566.666</span> </h4>
+                            <h4 class="p-total-list">Total: <span>$445.444</span> </h4>
+                        </div>
+
+                        <button class="btn-eliminar-list">X</button>
+                    </li>
+                    <li>
+                        <img src="img/productos/producto1.png" alt="producto 2">
+                        <div class="info-carro">
+                            <h2 class="nom-carro">Nombre 1</h2>
+                            <h3 class="cat-carro">Categoría Producto</h3>
+                        </div>
+                        <div class="counter">
+                            <button class="btn" onclick="decrease()">−</button>
+                            <div class="value" id="counterValue">1</div>
+                            <button class="btn" onclick="increase()">+</button>
+                        </div>
+                        <div class="precio-list">
+
+                            <h4 class="p-normal-list">Unidad: <span>$566.666</span> </h4>
+                            <h4 class="p-total-list">Total: <span>$445.444</span> </h4>
+                        </div>
+
+                        <button class="btn-eliminar-list">X</button>
+                    </li>
+                    <li>
+                        <img src="img/productos/producto1.png" alt="producto 2">
+                        <div class="info-carro">
+                            <h2 class="nom-carro">Nombre 1</h2>
+                            <h3 class="cat-carro">Categoría Producto</h3>
+                        </div>
+                        <div class="counter">
+                            <button class="btn" onclick="decrease()">−</button>
+                            <div class="value" id="counterValue">1</div>
+                            <button class="btn" onclick="increase()">+</button>
+                        </div>
+                        <div class="precio-list">
+
+                            <h4 class="p-normal-list">Unidad: <span>$566.666</span> </h4>
+                            <h4 class="p-total-list">Total: <span>$445.444</span> </h4>
+                        </div>
+
+                        <button class="btn-eliminar-list">X</button>
+                    </li>
+                    <li>
+                        <img src="img/productos/producto1.png" alt="producto 2">
+                        <div class="info-carro">
+                            <h2 class="nom-carro">Nombre 1</h2>
+                            <h3 class="cat-carro">Categoría Producto</h3>
+                        </div>
+                        <div class="counter">
+                            <button class="btn" onclick="decrease()">−</button>
+                            <div class="value" id="counterValue">1</div>
+                            <button class="btn" onclick="increase()">+</button>
+                        </div>
+                        <div class="precio-list">
+
+                            <h4 class="p-normal-list">Unidad: <span>$566.666</span> </h4>
+                            <h4 class="p-total-list">Total: <span>$445.444</span> </h4>
+                        </div>
+
+                        <button class="btn-eliminar-list">X</button>
+                    </li>
+
+                    <li>
+                        <img src="img/productos/producto3.png" alt="producto 2">
+                        <div class="info-carro">
+                            <h2 class="nom-carro">Nombre 1</h2>
+                            <h3 class="cat-carro">Categoría Producto</h3>
+                        </div>
+                        <div class="counter">
+                            <button class="btn" onclick="decrease()">−</button>
+                            <div class="value" id="counterValue">1</div>
+                            <button class="btn" onclick="increase()">+</button>
+                        </div>
+                        <div class="precio-list">
+
+                            <h4 class="p-normal-list">Unidad: <span>$566.666</span> </h4>
+                            <h4 class="p-total-list">Total: <span>$445.444</span> </h4>
+                        </div>
+
+                        <button class="btn-eliminar-list">X</button>
+                    </li>
+                    <li>
+                        <img src="img/productos/producto3.png" alt="producto 2">
+                        <div class="info-carro">
+                            <h2 class="nom-carro">Nombre 1</h2>
+                            <h3 class="cat-carro">Categoría Producto</h3>
+                        </div>
+                        <div class="counter">
+                            <button class="btn" onclick="decrease()">−</button>
+                            <div class="value" id="counterValue">1</div>
+                            <button class="btn" onclick="increase()">+</button>
+                        </div>
+                        <div class="precio-list">
+
+                            <h4 class="p-normal-list">Unidad: <span>$566.666</span> </h4>
+                            <h4 class="p-total-list">Total: <span>$445.444</span> </h4>
+                        </div>
+
+                        <button class="btn-eliminar-list">X</button>
+                    </li>
+                    <li>
+                        <img src="img/productos/producto3.png" alt="producto 2">
+                        <div class="info-carro">
+                            <h2 class="nom-carro">Nombre 1</h2>
+                            <h3 class="cat-carro">Categoría Producto</h3>
+                        </div>
+                        <div class="counter">
+                            <button class="btn" onclick="decrease()">−</button>
+                            <div class="value" id="counterValue">1</div>
+                            <button class="btn" onclick="increase()">+</button>
+                        </div>
+                        <div class="precio-list">
+
+                            <h4 class="p-normal-list">Unidad: <span>$566.666</span> </h4>
+                            <h4 class="p-total-list">Total: <span>$445.444</span> </h4>
+                        </div>
+
+                        <button class="btn-eliminar-list">X</button>
+                    </li>
+                    <button class="btn-coti">Cotizar:<span class="total-coti">$456.665</span></button>
+                </ul>
+
+            </div>
+
+
+            <ul class="menu">
+                <li><a href="#inicio">Ofertas</a></li>
+                <li><a href="file:///C:/Users/lenovo/Desktop/neo%20aseo/catalogo.html">Catálogo</a></li>
+                <li class="li-logo"><a href="#inicio">
+                        <div class="logo"><img src="img/logoneaoaseo.png" alt="logo"></div>
+                    </a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li class="li-carro"><a href="#compra">Mi compra <img src="img/shopping.png"
+                            alt="imagen carro compra"></a><span>0</span></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+
+
+        <section>
+            <div class="slideshow">
+                <div class="slides">
+                    <div class="slide " style="background-image: url(img/img1.jpg);"></div>
+                    <div class="slide " style="background-image: url(img/img2.jpg);"></div>
+                    <div class="slide " style="background-image: url(img/img3.jpg);"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="letter">
+            <div class="info-letter">
+                <h1>Enterate de nuevas ofertas</h1>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Numquam aperiam aliquam laudantium,
+                    illum debitis perferendis</p>
+            </div>
+
+            <div class="box-letter">
+                <h3>Ingresa tu correo</h3>
+                <input type="text" value="" name="txtCorreo" placeholder="Correo">
+                <button class="btnLetter">suscribirse</button>
+            </div>
+        </section>
+        <section class="carro-inicio">
+
+
+
+            <h1>Productos en oferta</h1>
+            <div class="box-carro">
+                <div class="producto">
+                    <div class="info-oferta"><span>30</span>%</div>
+                    <span class="id-producto"></span>
+                    <img src="img/productos/producto1.png" alt="imagen producto" class="img-producto">
+                    <h2 class="info-p-nombre">Nombre Producto</h2>
+                    <h3 class="info-p-categoria">Categoria producto</h3>
+                    <div class="p-precio">
+                        <h4 class="p-normal">$566.666</h4>
+                        <h4 class="p-oferta">$445.444</h4>
+                    </div>
+                    <p class="info-p-carac">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint nesciunt
+                        dolore quidem libero sed
+                        voluptates, dolorem magnam eum nulla soluta harum natus repudiandae facere incidunt. Soluta
+                        numquam quis repellat esse!</p>
+                    <button class="btn-cotizar">Cotizar</button>
+                </div>
+
+                <div class="producto">
+                    <div class="info-oferta"><span>15</span>%</div>
+                    <span class="id-producto"></span>
+                    <img src="img/productos/producto2.png" alt="imagen producto" class="img-producto">
+                    <h2 class="info-p-nombre">Nombre Producto</h2>
+                    <h3 class="info-p-categoria">Categoria producto</h3>
+                    <div class="p-precio">
+                        <h4 class="p-normal">$566.666</h4>
+                        <h4 class="p-oferta">$445.444</h4>
+                    </div>
+                    <p class="info-p-carac">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint nesciunt
+                        dolore quidem libero sed
+                        voluptates, dolorem magnam eum nulla soluta harum natus repudiandae facere incidunt. Soluta
+                        numquam quis repellat esse!</p>
+                    <button class="btn-cotizar">Cotizar</button>
+                </div>
+
+                <div class="producto">
+                    <div class="info-oferta"><span>20</span>%</div>
+                    <span class="id-producto"></span>
+                    <img src="img/productos/producto3.png" alt="imagen producto" class="img-producto">
+                    <h2 class="info-p-nombre">Nombre Producto</h2>
+                    <h3 class="info-p-categoria">Categoria producto</h3>
+                    <div class="p-precio">
+                        <h4 class="p-normal">$566.666</h4>
+                        <h4 class="p-oferta">$445.444</h4>
+                    </div>
+                    <p class="info-p-carac">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint nesciunt
+                        dolore quidem libero sed
+                        voluptates, dolorem magnam eum nulla soluta harum natus repudiandae facere incidunt. Soluta
+                        numquam quis repellat esse!</p>
+                    <button class="btn-cotizar">Cotizar</button>
+                </div>
+
+
+                <div class="producto">
+                    <div class="info-oferta"><span>10</span>%</div>
+                    <span class="id-producto"></span>
+                    <img src="img/productos/producto1.png" alt="imagen producto" class="img-producto">
+                    <h2 class="info-p-nombre">Nombre Producto</h2>
+                    <h3 class="info-p-categoria">Categoria producto</h3>
+                    <div class="p-precio">
+                        <h4 class="p-normal">$566.666</h4>
+                        <h4 class="p-oferta">$445.444</h4>
+                    </div>
+                    <p class="info-p-carac">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint nesciunt
+                        dolore quidem libero sed
+                        voluptates, dolorem magnam eum nulla soluta harum natus repudiandae facere incidunt. Soluta
+                        numquam quis repellat esse!</p>
+                    <button class="btn-cotizar">Cotizar</button>
+                </div>
+                <div class="producto">
+                    <div class="info-oferta"><span>20</span>%</div>
+                    <span class="id-producto"></span>
+                    <img src="img/productos/producto3.png" alt="imagen producto" class="img-producto">
+                    <h2 class="info-p-nombre">Nombre Producto</h2>
+                    <h3 class="info-p-categoria">Categoria producto</h3>
+                    <div class="p-precio">
+                        <h4 class="p-normal">$566.666</h4>
+                        <h4 class="p-oferta">$445.444</h4>
+                    </div>
+                    <p class="info-p-carac">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint nesciunt
+                        dolore quidem libero sed
+                        voluptates, dolorem magnam eum nulla soluta harum natus repudiandae facere incidunt. Soluta
+                        numquam quis repellat esse!</p>
+                    <button class="btn-cotizar">Cotizar</button>
+                </div>
+
+
+                <div class="producto">
+                    <div class="info-oferta"><span>10</span>%</div>
+                    <span class="id-producto"></span>
+                    <img src="img/productos/producto1.png" alt="imagen producto" class="img-producto">
+                    <h2 class="info-p-nombre">Nombre Producto</h2>
+                    <h3 class="info-p-categoria">Categoria producto</h3>
+                    <div class="p-precio">
+                        <h4 class="p-normal">$566.666</h4>
+                        <h4 class="p-oferta">$445.444</h4>
+                    </div>
+                    <p class="info-p-carac">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint nesciunt
+                        dolore quidem libero sed
+                        voluptates, dolorem magnam eum nulla soluta harum natus repudiandae facere incidunt. Soluta
+                        numquam quis repellat esse!</p>
+                    <button class="btn-cotizar">Cotizar</button>
+                </div>
+                <div class="producto">
+                    <div class="info-oferta"><span>20</span>%</div>
+                    <span class="id-producto"></span>
+                    <img src="img/productos/producto3.png" alt="imagen producto" class="img-producto">
+                    <h2 class="info-p-nombre">Nombre Producto</h2>
+                    <h3 class="info-p-categoria">Categoria producto</h3>
+                    <div class="p-precio">
+                        <h4 class="p-normal">$566.666</h4>
+                        <h4 class="p-oferta">$445.444</h4>
+                    </div>
+                    <p class="info-p-carac">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint nesciunt
+                        dolore quidem libero sed
+                        voluptates, dolorem magnam eum nulla soluta harum natus repudiandae facere incidunt. Soluta
+                        numquam quis repellat esse!</p>
+                    <button class="btn-cotizar">Cotizar</button>
+                </div>
+
+
+                <div class="producto">
+                    <div class="info-oferta"><span>10</span>%</div>
+                    <span class="id-producto"></span>
+                    <img src="img/productos/producto1.png" alt="imagen producto" class="img-producto">
+                    <h2 class="info-p-nombre">Nombre Producto</h2>
+                    <h3 class="info-p-categoria">Categoria producto</h3>
+                    <div class="p-precio">
+                        <h4 class="p-normal">$566.666</h4>
+                        <h4 class="p-oferta">$445.444</h4>
+                    </div>
+
+                    <p class="info-p-carac">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint nesciunt
+                        dolore quidem libero sed
+                        voluptates, dolorem magnam eum nulla soluta harum natus repudiandae facere incidunt. Soluta
+                        numquam quis repellat esse!</p>
+                    <button class="btn-cotizar">Cotizar</button>
+                </div>
+
+
+
+
+        </section>
+
+        <section class="categorias">
+            <h1>Categoria</h1>
+            <div class="box-categoria">
+                <div style="background-image: url(img/productos/producto2.png);">
+                    <div>
+                        <h2>título categoria</h2>
+                        <button>Ver los productos</button>
+                    </div>
+
+                </div>
+                <div style="background-image: url(img/productos/producto2.png);">
+                    <div>
+                        <h2>título categoria</h2>
+                        <button>Ver los productos</button>
+                    </div>
+
+                </div>
+                <div style="background-image: url(img/productos/producto2.png);">
+                    <div>
+                        <h2>título categoria</h2>
+                        <button>Ver los productos</button>
+                    </div>
+
+                </div>
+                <div style="background-image: url(img/productos/producto2.png);">
+                    <div>
+                        <h2>título categoria</h2>
+                        <button>Ver los productos</button>
+                    </div>
+
+                </div>
+                <div style="background-image: url(img/productos/producto2.png);">
+                    <div>
+                        <h2>título categoria</h2>
+                        <button>Ver los productos</button>
+                    </div>
+
+                </div>
+                <div style="background-image: url(img/productos/producto2.png);">
+                    <div>
+                        <h2>título categoria</h2>
+                        <button>Ver los productos</button>
+                    </div>
+
+                </div>
+                <div style="background-image: url(img/productos/producto2.png);">
+                    <div>
+                        <h2>título categoria</h2>
+                        <button>Ver los productos</button>
+                    </div>
+
+                </div>
+                <div style="background-image: url(img/productos/producto2.png);">
+                    <div>
+                        <h2>título categoria</h2>
+                        <button>Ver los productos</button>
+                    </div>
+
+                </div>
+
+
+
+            </div>
+
+        </section>
+
+        <section class="somos" style="background-image: url(img/img-somos.jpg);">
+
+            <div class="filtro-n"></div>
+            <div class="info-somos">
+                <h1>Somos empresa</h1>
+                <p>Somos una empresa dedicada a la comercialización de productos de limpieza para el hogar e industrias.
+                    Ofrecemos soluciones de calidad a precios convenientes, enfocándonos en la higienización de espacios
+                    y el valor que esto aporta a nuestros clientes.
+
+                    Nuestra misión es brindar un servicio rápido, seguro y con entregas puntuales.
+                    Aspiramos a ser un referente en eficiencia, atención al cliente y respuesta oportuna a sus
+                    necesidades.</p>
+            </div>
+            <div class="contacto">
+                <h1>Hablemos</h1>
+                <form action="#">
+                    <div>
+                        <label for="nombre">Nombre</label>
+                        <input type="text" value="" name="txtNombre">
+                    </div>
+                    <div>
+                        <label for="correo">Correo</label>
+                        <input type="text" value="" name="txtCorreo">
+                    </div>
+                    <div>
+                        <label for="telefono">Teléfono</label>
+                        <input type="text" value="" name="txtTelefono">
+                    </div>
+                    <div>
+                        <label for="Name">Comentario</label>
+                        <textarea name="txtComentario" value=""></textarea>
+                    </div>
+                    <input type="submit" value="Enviar" name="btnEnviar">
+                </form>
+            </div>
+
+        </section>
+
+
+    </main>
+    <footer>
+        <div class="foo-info">
+            <ul>
+                <li>
+                    <div class="foo-tel">
+                        <h2>Teléfonos de atención al cliente</h2>
+                        <a href="tel:+5623363665">+56 336 366 65</a>
+                        <a href="tel:+56944044051">+56 944 044 051</a>
+                        <a href="tel:+56998836038">+34 600 111 222</a>
+                    </div>
+                <li>
+                    <div class="foo-mail">
+                        <h2>Correos de atención al cliente</h2>
+                        <a href="mailto:neoaseos@neoaseos.cl">neoaseos@neoaseos.cl</a>
+                        <a href="mailto:ventas@neoaseos.cl">ventas@neoaseos.cl</a>
+                        <a href="mailto:jbahumadat@gmail.com">jbahumadat@gmail.com</a>
+                    </div>
+                </li>
+                <li>
+                    <div class="foo-dir">
+                        <h2>Dirección</h2>
+                        <a href="https://maps.app.goo.gl/qEcVCr7sjEgJMepP8">Los Vilos 6540 La Granja</a>
+                    </div>
+                </li>
+                <li>
+                    <div class="foo-hora">
+                        <h2>Horarios de atención</h2>
+                        <h3>09:00 hrs - - 20:00 hrs</h3>
+                    </div>
+                </li>
+            </ul>
+        </div>
+        <div class="foo-legal">
+            <ul>
+                <li><a href="#">Sobre nosotros</a></li>
+                <li><a href="#">Políticas de la privacidad</a></li>
+                <li><a href="#">Términos y condiciones</a></li>
+                <li><a href="#">Políticas de dovoluciones y reembolsos</a></li>
+                <li><a href="#">Envíos y entregas</a></li>
+                <li><img src="img/mercado_pago_logo.png" alt="Mercado pago"></li>
+
+            </ul>
+        </div>
+        <div class="foo-redes">
+            <ul>
+                <h2>Síguenos y entérate de nuevos productos y ofertas</h2>
+                <li>
+                    <a href="#">
+                        <img src="img/whatsapp-negro.png" alt="whatsapp neo aseo">
+                    </a>
+                    <a href="#">
+                        <img src="img/instagram.png" alt="instagram neo aseo">
+                    </a>
+
+
+                </li>
+                <li>
+                    <p>©copyright 2025 Neo Aseos. Todos los derechos reservados.</p>
+                </li>
+            </ul>
+        </div>
+    </footer>
+
+</body>
+
+</html>
